@@ -1,0 +1,47 @@
+@import "tailwindcss";
+@import "@fontsource/geist-sans/400.css";
+@import "@fontsource/geist-sans/500.css";
+@import "@fontsource/geist-sans/600.css";
+@import "@fontsource/geist-sans/700.css";
+
+@theme {
+  --font-sans: "Geist Sans", ui-sans-serif, system-ui, -apple-system, sans-serif;
+
+  /* Brand palette, exactly as specified */
+  --color-success: #00bc7d;
+  --color-danger: #fb2c36;
+  --color-warning: #f0b409;
+  --color-neutral: #737373;
+  --color-primary: #2b7fff;
+  --color-gold: oklch(79.5% 0.184 86.047);
+
+  /* Shared border tone used across cards, inputs, dividers */
+  --color-app-border: oklch(55.1% 0.027 264.364);
+}
+
+html,
+body,
+#root {
+  height: 100%;
+  font-family: var(--font-sans);
+
+}
+
+body {
+  font-family: var(--font-sans);
+  -webkit-font-smoothing: antialiased;
+  background-color: #ffffff;
+}
+
+/* Sonner toaster: keep it centered top, tuned to the brand palette */
+:root {
+  --normal-bg: #ffffff;
+  --normal-border: var(--color-app-border);
+  --normal-text: #171717;
+  --success-bg: color-mix(in oklch, var(--color-success) 12%, white);
+  --success-border: var(--color-success);
+  --success-text: #05543a;
+  --error-bg: color-mix(in oklch, var(--color-danger) 10%, white);
+  --error-border: var(--color-danger);
+  --error-text: #7a1116;
+}
