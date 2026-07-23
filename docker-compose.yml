@@ -1,7 +1,6 @@
 services:
   app:
-    build: .
-    image: takota-attendance-app:latest
+    image: rafiramdhani123/takota-attendance-app:latest
     ports:
       - "3000:80"
     restart: unless-stopped
